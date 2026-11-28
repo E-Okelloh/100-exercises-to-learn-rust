@@ -14,7 +14,7 @@ mod tests {
     use crate::speed;
 
     #[test]
-    fn case1() {
+    fn case1() {P
         assert_eq!(speed(0, 10, 10), 1);
     }
 
